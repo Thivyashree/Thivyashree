@@ -2,7 +2,7 @@
 
 💻 Aspiring Software Engineer
 
-* 🔭 🔭 Here's my <a href="https://thivyashree-dev-space.lovable.app/" target="_blank">Portfolio</a>
+* 🔭 Here's my <a href="https://thivyashree-dev-space.lovable.app/" target="_blank">Portfolio</a>
 * 🌱 I’m currently learning Full Stack Development, DSA, AI & Data Science
 * 📚 Exploring modern technologies and building real-world projects
 * ⚡ Fun fact: I love learning new technologies and improving my skills every day
